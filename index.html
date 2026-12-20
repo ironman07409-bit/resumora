@@ -1,1 +1,289 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resumora — Your Career, Your Story</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f8fc;
+  color: #10182b;
+}
+
+header {
+  background: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+  color: #7867f5;
+}
+
+nav a {
+  text-decoration: none;
+  color: #30364a;
+  margin-left: 22px;
+  font-size: 14px;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px 90px;
+  background: linear-gradient(135deg, #f7f8fc, #eeecff);
+}
+
+.tag {
+  color: #7867f5;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: clamp(38px, 7vw, 65px);
+  line-height: 1.1;
+  max-width: 850px;
+  margin: auto;
+}
+
+h1 span {
+  color: #7867f5;
+}
+
+.hero p {
+  color: #667085;
+  max-width: 570px;
+  margin: 25px auto;
+  line-height: 1.7;
+}
+
+.btn {
+  display: inline-block;
+  background: #7867f5;
+  color: white;
+  padding: 15px 28px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+section {
+  padding: 75px 7%;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  color: #667085;
+  margin-bottom: 40px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.feature {
+  background: white;
+  padding: 30px;
+  border: 1px solid #e8e8f0;
+  border-radius: 14px;
+  text-align: left;
+}
+
+.feature .emoji {
+  font-size: 30px;
+}
+
+.feature h3 {
+  margin: 18px 0 10px;
+}
+
+.feature p {
+  color: #667085;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.steps {
+  background: #10182b;
+  color: white;
+}
+
+.steps .subtitle {
+  color: #c2c7d3;
+}
+
+.step {
+  background: #1b2740;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.step p {
+  color: #c2c7d3;
+  margin-top: 10px;
+}
+
+.cta {
+  background: #eeecff;
+}
+
+footer {
+  background: #10182b;
+  color: white;
+  padding: 35px 7%;
+  text-align: center;
+}
+
+footer p {
+  color: #aeb6c7;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+@media(max-width: 600px) {
+  header {
+    padding: 18px 5%;
+  }
+
+  nav a {
+    margin-left: 10px;
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 75px 18px;
+  }
+
+  section {
+    padding: 60px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Resumora.</div>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="tag">YOUR CAREER STARTS HERE</div>
+    <h1>Your career. Your story. <span>Your next step.</span></h1>
+    <p>
+      Create professional resumes, improve your applications
+      and prepare for your next career opportunity with Resumora.
+    </p>
+    <a href="#features" class="btn">Explore Resumora →</a>
+  </section>
+
+  <section id="features">
+    <h2>Everything you need to move forward</h2>
+    <p class="subtitle">
+      Smart career tools designed for students, freshers and professionals.
+    </p>
+
+    <div class="features">
+      <div class="feature">
+        <div class="emoji">📄</div>
+        <h3>Resume Builder</h3>
+        <p>Create clean, professional resumes with easy-to-use templates.</p>
+      </div>
+
+      <div class="feature">
+        <div class="emoji">✨</div>
+        <h3>AI Resume Assistant</h3>
+        <p>Get help improving your resume wording and descriptions.</p>
+      </div>
+
+      <div class="feature">
+        <div class="emoji">📊</div>
+        <h3>Resume Analyzer</h3>
+        <p>Review your resume and identify areas that need improvement.</p>
+      </div>
+
+      <div class="feature">
+        <div class="emoji">✉️</div>
+        <h3>Cover Letter Maker</h3>
+        <p>Prepare personalized cover letters for job applications.</p>
+      </div>
+
+      <div class="feature">
+        <div class="emoji">🎯</div>
+        <h3>Job Matching</h3>
+        <p>Explore opportunities that match your skills and interests.</p>
+      </div>
+
+      <div class="feature">
+        <div class="emoji">🎤</div>
+        <h3>Interview Preparation</h3>
+        <p>Practice common interview questions and improve your answers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps">
+    <h2>Three steps to get started</h2>
+    <p class="subtitle">A simple beginning to your career journey.</p>
+
+    <div class="features">
+      <div class="step">
+        <h3>01. Create</h3>
+        <p>Enter your education, skills and experience.</p>
+      </div>
+      <div class="step">
+        <h3>02. Improve</h3>
+        <p>Review and improve your professional profile.</p>
+      </div>
+      <div class="step">
+        <h3>03. Apply</h3>
+        <p>Prepare for opportunities with confidence.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="about">
+    <h2>Build your next opportunity.</h2>
+    <p class="subtitle">
+      Your journey deserves a professional beginning.
+    </p>
+    <a href="#features" class="btn">Discover Resumora</a>
+  </section>
+</main>
+
+<footer>
+  <div class="logo">Resumora.</div>
+  <p>Your career. Your story. Your next step.</p>
+  <p>© 2026 Resumora. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
