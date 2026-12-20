@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resumora | Resume Builder</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6fc;
+  color: #10182b;
+}
+
+header {
+  background: #10182b;
+  color: white;
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #a99cff;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 35px auto;
+  padding: 0 18px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+.intro {
+  color: #667085;
+  margin-bottom: 30px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.panel {
+  background: white;
+  padding: 24px;
+  border-radius: 14px;
+  border: 1px solid #e5e7ef;
+}
+
+.panel h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  margin: 15px 0 7px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d9dce7;
+  border-radius: 7px;
+  font: inherit;
+}
+
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+input:focus, textarea:focus {
+  outline: 2px solid #a99cff;
+  border-color: #7867f5;
+}
+
+button {
+  border: none;
+  background: #7867f5;
+  color: white;
+  padding: 13px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: .9;
+}
+
+.download {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.resume {
+  background: white;
+  padding: 30px;
+  min-height: 600px;
+  border-radius: 8px;
+  border: 1px solid #e5e7ef;
+  overflow-wrap: anywhere;
+}
+
+.resume h2 {
+  color: #7867f5;
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.resume h3 {
+  border-bottom: 2px solid #7867f5;
+  padding-bottom: 6px;
+  margin: 24px 0 10px;
+  font-size: 15px;
+  text-transform: uppercase;
+}
+
+.resume p {
+  line-height: 1.6;
+  font-size: 14px;
+  white-space: pre-wrap;
+}
+
+.contact {
+  color: #667085;
+  font-size: 12px !important;
+  margin-bottom: 20px;
+}
+
+.hint {
+  color: #667085;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+@media(max-width: 750px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  header, .intro, .form-panel,
+  .container > h1, .container > .intro {
+    display: none !important;
+  }
+
+  .container {
+    margin: 0;
+    padding: 0;
+    max-width: none;
+  }
+
+  .layout {
+    display: block;
+  }
+
+  .preview-panel {
+    padding: 0;
+    border: none;
+  }
+
+  .preview-panel > h2,
+  .download {
+    display: none !important;
+  }
+
+  .resume {
+    border: none;
+    border-radius: 0;
+    padding: 20px;
+    min-height: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Resumora.</div>
+  <a href="index.html">← Home</a>
+</header>
+
+<div class="container">
+
+  <h1>Resume Builder</h1>
+  <p class="intro">
+    Create your professional resume with Resumora.
+  </p>
+
+  <div class="layout">
+
+    <div class="panel form-panel">
+      <h2>Your Information</h2>
+
+      <label>Full Name</label>
+      <input id="name" placeholder="Enter your full name">
+
+      <label>Email Address</label>
+      <input id="email" type="email" placeholder="Enter your email">
+
+      <label>Phone Number</label>
+      <input id="phone" placeholder="Enter phone number">
+
+      <label>Location</label>
+      <input id="location" placeholder="City, State">
+
+      <label>Professional Summary</label>
+      <textarea id="summary" placeholder="Write a short professional introduction"></textarea>
+
+      <label>Education</label>
+      <textarea id="education" placeholder="Degree, school or college, year"></textarea>
+
+      <label>Skills</label>
+      <textarea id="skills" placeholder="HTML, CSS, Communication, Excel..."></textarea>
+
+      <label>Projects / Experience</label>
+      <textarea id="projects" placeholder="Describe your projects or experience"></textarea>
+
+      <p class="hint">
+        Your information is displayed in the preview on this page.
+      </p>
+    </div>
+
+    <div class="panel preview-panel">
+      <h2>Live Resume Preview</h2>
+
+      <div class="resume" id="resume">
+
+        <h2 id="outName">Your Name</h2>
+
+        <p class="contact" id="outContact">
+          email@example.com | Phone | Location
+        </p>
+
+        <h3>Professional Summary</h3>
+        <p id="outSummary">Your professional summary will appear here.</p>
+
+        <h3>Education</h3>
+        <p id="outEducation">Your education details will appear here.</p>
+
+        <h3>Skills</h3>
+        <p id="outSkills">Your skills will appear here.</p>
+
+        <h3>Projects & Experience</h3>
+        <p id="outProjects">Your projects will appear here.</p>
+
+      </div>
+
+      <button class="download" onclick="window.print()">
+        Print / Save as PDF
+      </button>
+
+    </div>
+
+  </div>
+</div>
+
+<script>
+const fields = [
+  "name", "email", "phone",
+  "location", "summary",
+  "education", "skills", "projects"
+];
+
+function updateResume() {
+
+  const getValue = id =>
+    document.getElementById(id).value.trim();
+
+  const safe = value =>
+    value.replace(/[&<>"']/g, char => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    })[char]);
+
+  document.getElementById("outName").textContent =
+    getValue("name") || "Your Name";
+
+  document.getElementById("outContact").textContent =
+    [
+      getValue("email"),
+      getValue("phone"),
+      getValue("location")
+    ].filter(Boolean).join(" | ") ||
+    "email@example.com | Phone | Location";
+
+  document.getElementById("outSummary").textContent =
+    getValue("summary") || "Your professional summary will appear here.";
+
+  document.getElementById("outEducation").textContent =
+    getValue("education") || "Your education details will appear here.";
+
+  document.getElementById("outSkills").textContent =
+    getValue("skills") || "Your skills will appear here.";
+
+  document.getElementById("outProjects").textContent =
+    getValue("projects") || "Your projects will appear here.";
+}
+
+fields.forEach(id => {
+  document.getElementById(id).addEventListener("input", updateResume);
+});
+</script>
+
+</body>
+</html>
